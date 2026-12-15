@@ -4,54 +4,54 @@
   
   <!-- Main / Homepage -->
   <url>
-    <loc>https://outboundindonesia.web.id/</loc>
+    <loc>https://outboundindonesia.vercel.app/</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/tim_building_perusahaan_outboundindonesia.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/tim_building_perusahaan_outboundindonesia.webp</image:loc>
       <image:title>Outbound Indonesia Team Building</image:title>
     </image:image>
   </url>
 
   <!-- Core Pages -->
   <url>
-    <loc>https://outboundindonesia.web.id/tentang</loc>
+    <loc>https://outboundindonesia.vercel.app/tentang</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <url>
-    <loc>https://outboundindonesia.web.id/paket</loc>
+    <loc>https://outboundindonesia.vercel.app/paket</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/fasilitas</loc>
+    <loc>https://outboundindonesia.vercel.app/fasilitas</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/artikel</loc>
+    <loc>https://outboundindonesia.vercel.app/artikel</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/galeri</loc>
+    <loc>https://outboundindonesia.vercel.app/galeri</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/penulis</loc>
+    <loc>https://outboundindonesia.vercel.app/penulis</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -59,56 +59,56 @@
 
   <!-- Package Detail Pages -->
   <url>
-    <loc>https://outboundindonesia.web.id/Corporate-Gathering-Malang</loc>
+    <loc>https://outboundindonesia.vercel.app/Corporate-Gathering-Malang</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/Family-Gathering-Malang</loc>
+    <loc>https://outboundindonesia.vercel.app/Family-Gathering-Malang</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/Fun-Outbound-Malang</loc>
+    <loc>https://outboundindonesia.vercel.app/Fun-Outbound-Malang</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/Outbound-Sekolah-dan-Mahasiswa-Malang</loc>
+    <loc>https://outboundindonesia.vercel.app/Outbound-Sekolah-dan-Mahasiswa-Malang</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/Outbound-Team-Building-Corporate-Malang</loc>
+    <loc>https://outboundindonesia.vercel.app/Outbound-Team-Building-Corporate-Malang</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/Paintball-Full-Combat-Malang</loc>
+    <loc>https://outboundindonesia.vercel.app/Paintball-Full-Combat-Malang</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/Rafting-Arung-Jeram-Malang</loc>
+    <loc>https://outboundindonesia.vercel.app/Rafting-Arung-Jeram-Malang</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/Rafting-Family-Malang</loc>
+    <loc>https://outboundindonesia.vercel.app/Rafting-Family-Malang</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -116,42 +116,42 @@
 
   <!-- Article Detail Pages -->
   <url>
-    <loc>https://outboundindonesia.web.id/blog/perlengkapan-outbound-pegunungan</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/perlengkapan-outbound-pegunungan</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/alat-keselamatan-outbound-navigasi-darat-gunung</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/alat-keselamatan-outbound-navigasi-darat-gunung</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/layering-system-jaket-bahan-tenda-gunung</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/layering-system-jaket-bahan-tenda-gunung</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/packing-tas-carrier-p3k-outbound-3d2n</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/packing-tas-carrier-p3k-outbound-3d2n</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/Panduan-Memilih-Paket-Outbound-Malang-yang-Tepat</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/Panduan-Memilih-Paket-Outbound-Malang-yang-Tepat</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/Rekomendasi-Tempat-Outbound-Terpopuler-di-Malang-Raya</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/Rekomendasi-Tempat-Outbound-Terpopuler-di-Malang-Raya</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -159,68 +159,68 @@
 
   <!-- New Blog Articles (Pillar & Clusters) -->
   <url>
-    <loc>https://outboundindonesia.web.id/blog/outbound-indonesia</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/outbound-indonesia</loc>
     <lastmod>2026-10-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/outbound-indonesia-team-building.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/outbound-indonesia-team-building.webp</image:loc>
       <image:title>Panduan Komprehensif Outbound Indonesia</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/metode-experiential-learning-outbound-games-team-building</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/metode-experiential-learning-outbound-games-team-building</loc>
     <lastmod>2026-10-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/siklus-kolb-outbound.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/siklus-kolb-outbound.webp</image:loc>
       <image:title>Experiential Learning Outbound dan 12 Games Team Building</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/biaya-paket-outbound-perusahaan-lokasi-terbaik</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/biaya-paket-outbound-perusahaan-lokasi-terbaik</loc>
     <lastmod>2026-10-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/rab-outbound-perusahaan.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/rab-outbound-perusahaan.webp</image:loc>
       <image:title>Biaya Paket Outbound Perusahaan dan Lokasi Terbaik</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/standar-fasilitator-outbound-bnsp-aeli-vendor-eo</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/standar-fasilitator-outbound-bnsp-aeli-vendor-eo</loc>
     <lastmod>2026-10-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/sertifikasi-fasilitator-outbound.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/sertifikasi-fasilitator-outbound.webp</image:loc>
       <image:title>Standar Fasilitator Outbound BNSP AELI dan Pilih Vendor</image:title>
     </image:image>
   </url>
 
   <!-- Outbound Training Educational Pillar & Clusters -->
   <url>
-    <loc>https://outboundindonesia.web.id/blog/pengertian-outbound-training</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/pengertian-outbound-training</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/pengertian-outbound-training.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/pengertian-outbound-training.webp</image:loc>
       <image:title>Pengertian Outbound Training, Ciri, dan Contoh</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/contoh-kegiatan-outbound-training</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/contoh-kegiatan-outbound-training</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/contoh-kegiatan-outbound-low-impact.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/contoh-kegiatan-outbound-low-impact.webp</image:loc>
       <image:title>Contoh Kegiatan Outbound Training Seru dan Bermakna</image:title>
     </image:image>
   </url>
@@ -228,162 +228,162 @@
   
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/cara-mengukur-keberhasilan-outbound-training</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/cara-mengukur-keberhasilan-outbound-training</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/evaluasi-outbound-training.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/evaluasi-outbound-training.webp</image:loc>
       <image:title>Cara Mengukur Keberhasilan Outbound Training</image:title>
     </image:image>
   </url>
 
   <!-- Vendor Selection Pillar & Clusters -->
   <url>
-    <loc>https://outboundindonesia.web.id/blog/daftar-vendor-outbound-di-indonesia</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/daftar-vendor-outbound-di-indonesia</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/matriks-vendor-outbound-indonesia.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/matriks-vendor-outbound-indonesia.webp</image:loc>
       <image:title>Daftar Vendor Outbound di Indonesia dan Perbandingannya</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/kriteria-standar-evaluasi-vendor-outbound-kantor</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/kriteria-standar-evaluasi-vendor-outbound-kantor</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/checklist-legalitas-vendor-outbound.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/checklist-legalitas-vendor-outbound.webp</image:loc>
       <image:title>Kriteria Memilih Vendor Outbound Kantor yang Aman</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/perbedaan-outing-gathering-team-building-outbound-training</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/perbedaan-outing-gathering-team-building-outbound-training</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/tabel-perbedaan-outing-dan-outbound-training.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/tabel-perbedaan-outing-dan-outbound-training.webp</image:loc>
       <image:title>Beda Outing, Gathering, Team Building, Outbound Training</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/vendor-outbound-per-wilayah-dan-estimasi-biaya</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/vendor-outbound-per-wilayah-dan-estimasi-biaya</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/peta-vendor-outbound-jawa-jawa-barat.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/peta-vendor-outbound-jawa-jawa-barat.webp</image:loc>
       <image:title>Vendor Outbound per Wilayah dan Estimasi Biaya Paket</image:title>
     </image:image>
   </url>
 
   <!-- Team Building & Outbound Comparison Pillar & Clusters -->
   <url>
-    <loc>https://outboundindonesia.web.id/blog/perbedaan-outbound-dan-team-building</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/perbedaan-outbound-dan-team-building</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/perbedaan-outbound-dan-team-building.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/perbedaan-outbound-dan-team-building.webp</image:loc>
       <image:title>Perbedaan Outbound dan Team Building</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/cara-memilih-vendor-outbound-dan-team-building</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/cara-memilih-vendor-outbound-dan-team-building</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/kriteria-evaluasi-vendor-outbound.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/kriteria-evaluasi-vendor-outbound.webp</image:loc>
       <image:title>Cara Memilih Vendor Outbound dan Team Building: 7 Kriteria</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/cara-mengukur-efektivitas-roi-team-building</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/cara-mengukur-efektivitas-roi-team-building</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/kpi-team-building-pasca-event.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/kpi-team-building-pasca-event.webp</image:loc>
       <image:title>Cara Mengukur Efektivitas dan ROI Team Building Korporat</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/hybrid-outbound-team-building-2d1n-silo-mentality</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/hybrid-outbound-team-building-2d1n-silo-mentality</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/rundown-hybrid-2d1n.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/rundown-hybrid-2d1n.webp</image:loc>
       <image:title>Hybrid Outbound dan Team Building 2D1N Atasi Silo Mentality</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/outbound-training</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/outbound-training</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/outbound-training-tim-kerja-sama.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/outbound-training-tim-kerja-sama.webp</image:loc>
       <image:title>Outbound Training: Panduan Komprehensif Pengertian, Jenis, Manfaat, Biaya, dan Tips Memilih</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/siklus-belajar-kolb-outbound.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/siklus-belajar-kolb-outbound.webp</image:loc>
       <image:title>Diagram Siklus Belajar Kolb Outbound Training</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/jenis-permainan-outbound-training</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/jenis-permainan-outbound-training</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/permainan-balloon-train-outbound.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/permainan-balloon-train-outbound.webp</image:loc>
       <image:title>Permainan Balloon Train Outbound Training</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/raft-building-outbound.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/raft-building-outbound.webp</image:loc>
       <image:title>Raft Building Outbound Team Building Air</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/manfaat-outbound-training</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/manfaat-outbound-training</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/debriefing-outbound-tim.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/debriefing-outbound-tim.webp</image:loc>
       <image:title>Debriefing Outbound Training Tim Fasilitator</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/kerja-sama-tim-kantor.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/kerja-sama-tim-kantor.webp</image:loc>
       <image:title>Kerja Sama Tim Kantor Harmonis Pasca Outbound</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://outboundindonesia.web.id/blog/merencanakan-outbound-training</loc>
+    <loc>https://outboundindonesia.vercel.app/blog/merencanakan-outbound-training</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/perencanaan-outbound-training.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/perencanaan-outbound-training.webp</image:loc>
       <image:title>Perencanaan Outbound Training Komprehensif</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://outboundindonesia.web.id/assets/img/pemeriksaan-keselamatan-outbound.webp</image:loc>
+      <image:loc>https://outboundindonesia.vercel.app/assets/img/pemeriksaan-keselamatan-outbound.webp</image:loc>
       <image:title>Pemeriksaan Keselamatan Safety Outbound</image:title>
     </image:image>
   </url>
